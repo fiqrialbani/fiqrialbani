@@ -26,12 +26,13 @@ An Informatics Engineering student who loves building interactive and clean user
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <!-- JavaScript -->
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <!-- TypeScript -->
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <!-- React JS -->
   <img src="https://img.shields.io/badge/React_JS-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React JS" />
   <!-- Git -->
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
-
 ###  Featured Projects
 
 <table>
