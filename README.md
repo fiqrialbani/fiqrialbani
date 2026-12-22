@@ -33,7 +33,8 @@ An Informatics Engineering student who loves building interactive and clean user
   <!-- Git -->
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
-###  Featured Projects
+
+### Featured Projects
 
 <table>
   <tr>
