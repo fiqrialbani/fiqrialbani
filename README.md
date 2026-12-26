@@ -70,48 +70,6 @@ An Informatics Engineering student who loves building interactive and clean user
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
-### Featured Projects
-
-<table>
-  <tr>
-    <!-- Project 1: TaskHub -->
-    <td width="33%" valign="top">
-      <h3>TaskHub</h3>
-      <p>A clean, personalized, and Gen-Z friendly task management application to streamline daily productivity with a seamless user experience.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" />
-      </p>
-      <a href="https://task-hub-ruby-pi.vercel.app/" target="_blank"><b>Live Demo →</b></a>
-    </td>
-    <!-- Project 2: Top Up Games -->
-    <td width="33%" valign="top">
-      <h3>KK-Games Top Up</h3>
-      <p>A responsive front-end web platform designed for gaming top-up services, featuring a clean layout and optimized user flow.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" />
-      </p>
-      <a href="https://kk-games-top-up.vercel.app/" target="_blank"><b>Live Demo →</b></a>
-    </td>
-    <!-- Project 3: GameMatch -->
-    <td width="33%" valign="top">
-      <h3>GameMatch</h3>
-      <p>An interactive web-based gaming match platform built to deliver smooth performance and an engaging user interface.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" />
-      </p>
-      <a href="https://game-match-seven.vercel.app/" target="_blank"><b>Live Demo →</b></a>
-    </td>
-  </tr>
-</table>
-
-
-
 ## Connect
 
 <p align="center">
