@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Fiqri Albani</h1>
-  <p><b>Front-End Engineer • Informatics Engineering Student</b></p>
+  <p><b>Web Developer • Informatics Engineering Student</b></p>
   <p>Building responsive, clean, and user-friendly web interfaces</p>
    <img
     src="https://cdn.dribbble.com/userupload/2767203/file/original-168dcf7fbab12e47ebf83d020aaf11e0.gif"
