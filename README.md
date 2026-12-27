@@ -13,13 +13,12 @@
 
 ## About Me
 
-An Informatics Engineering student who loves building interactive and clean user interfaces. Mostly playing around with HTML, CSS, Tailwind, and JavaScript to bring ideas to life.
+Informatics Engineering student building clean, responsive web applications with React, TypeScript, Tailwind CSS, Node.js, and PostgreSQL. Currently exploring machine learning and computer networking, while sharpening my backend and testing skills through real projects.
 
 **Currently:**
-* Building responsive web applications using modern web technologies.
-* Refining UI/UX implementations to create seamless user journeys.
-* Deepening knowledge in modern JavaScript frameworks and engineering principles.
-
+* Building end-to-end web apps with React, TypeScript, and PostgreSQL.
+* Learning machine learning fundamentals and networking.
+* Improving code structure, testing, and UI/UX details.
 
 ## Tech Stack
 
