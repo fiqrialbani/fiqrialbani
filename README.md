@@ -1,8 +1,16 @@
 <div align="center">
   <h1>Fiqri Albani</h1>
-  <p><b>Web Developer • Informatics Engineering Student</b></p>
+
+  <p>
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&height=35&lines=Web+Developer;Informatics+Engineering+Student;Exploring+Machine+Learning;Aspiring+Software+Engineer"
+      alt="Typing SVG"
+    />
+  </p>
+
   <p>Building responsive, clean, and user-friendly web interfaces</p>
-   <img
+
+  <img
     src="https://cdn.dribbble.com/userupload/2767203/file/original-168dcf7fbab12e47ebf83d020aaf11e0.gif"
     width="250"
     alt="Spider-Man Pixel Rooftop"
@@ -36,6 +44,15 @@ Informatics Engineering student building clean, responsive web applications with
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+</p>
+
+## GitHub Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=fiqrialbani&theme=dark&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 ## Connect
