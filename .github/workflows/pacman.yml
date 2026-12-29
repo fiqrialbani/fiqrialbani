@@ -23,7 +23,6 @@ jobs:
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_user_name: ${{ github.repository_owner }}
+          games: 'bomberman'
+          hide_month_labels: 'false'
