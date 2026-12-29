@@ -55,6 +55,26 @@ Informatics Engineering student building clean, responsive web applications with
   />
 </p>
 
+## Contribution Graph
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/fiqrialbani/fiqrialbani/output/bomberman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/fiqrialbani/fiqrialbani/output/bomberman-contribution-graph.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/fiqrialbani/fiqrialbani/output/bomberman-contribution-graph.svg"
+      alt="Bomberman Contribution Graph"
+      width="100%"
+    />
+  </picture>
+</p>
+
 ## Connect
 
 <p align="center">
