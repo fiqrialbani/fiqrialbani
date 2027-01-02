@@ -55,7 +55,7 @@ Informatics Engineering student building clean, responsive web applications with
   />
 </p>
 
-## Contribution Graph
+## My Contribution Graph
 
 <p align="center">
   <picture>
